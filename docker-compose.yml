@@ -1,0 +1,17 @@
+services:
+  app:
+    build: .
+    image: mgmporto:latest
+    container_name: mgmporto
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    volumes:
+      - mgmporto-data:/data
+    read_only: true
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+
+volumes:
+  mgmporto-data:
