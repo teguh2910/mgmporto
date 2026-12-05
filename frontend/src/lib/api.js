@@ -14,3 +14,7 @@ export const listHoldings = () => req('/holdings');
 export const createHolding = (h) => req('/holdings', { method: 'POST', body: JSON.stringify(h) });
 export const updateHolding = (id, h) => req(`/holdings/${id}`, { method: 'PUT', body: JSON.stringify(h) });
 export const deleteHolding = (id) => req(`/holdings/${id}`, { method: 'DELETE' });
+export const getPrice = () => req('/price');
+export const listTrades = () => req('/trades');
+export const createTrade = (t) => req('/trades', { method: 'POST', body: JSON.stringify(t) });
+export const undoTrade = (id) => req(`/trades/${id}`, { method: 'DELETE' });

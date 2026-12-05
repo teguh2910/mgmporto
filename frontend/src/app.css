@@ -30,3 +30,54 @@ button.small { padding:5px 10px; font-size:.75rem; }
 header { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; }
 .pill { font-size:.72rem; padding:5px 12px; border-radius:99px; border:1px solid #10b98133; background:#10b98118; color:#34d399; }
 .pill.off { border-color:#f59e0b33; background:#f59e0b18; color:var(--accent); }
+.big.up { color:#34d399; } .big.down { color:#f87171; }
+ button:disabled { opacity:.4; cursor:not-allowed; }
+.badge.sell { background:#ef444425; color:#fca5a5; } .badge.buy { background:#10b98125; color:#6ee7b7; } td.down { color:#f87171; }
+
+/* ---- Kartu transaksi Jual/Beli ---- */
+input, select { width:100%; min-width:0; }
+select { appearance:none; padding-right:34px; cursor:pointer;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'><path d='M1 1l5 5 5-5' fill='none' stroke='%2394a3b8' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+  background-repeat:no-repeat; background-position:right 12px center; text-overflow:ellipsis; }
+.seg { display:grid; grid-template-columns:1fr 1fr; gap:6px; padding:5px; background:#0f172a; border:1px solid var(--line); border-radius:14px; margin-bottom:18px; }
+.seg-btn { background:transparent; color:var(--muted); padding:11px 14px; border-radius:10px; display:flex; align-items:center; justify-content:center; gap:8px; transition:background .2s,color .2s; }
+.seg-btn small { font-weight:400; opacity:.75; }
+.seg-btn:hover { color:#e2e8f0; }
+.seg-btn.sell.active { background:#ef4444; color:#fff; box-shadow:0 4px 14px #ef444440; }
+.seg-btn.buy.active { background:#10b981; color:#fff; box-shadow:0 4px 14px #10b98140; }
+.tgrid { display:grid; grid-template-columns:repeat(12,1fr); gap:16px 14px; align-items:start; }
+.tgrid label, .tgrid .field > label { display:grid; gap:6px; font-size:.75rem; color:var(--muted); font-weight:500; }
+.tgrid .field { display:grid; gap:6px; align-content:start; }
+.c4 { grid-column:span 4; } .c6 { grid-column:span 6; } .c12 { grid-column:span 12; }
+.affix { position:relative; display:flex; align-items:center; }
+.affix input { padding-left:12px; }
+.affix .prefix { position:absolute; left:12px; color:var(--muted); font-size:.85rem; pointer-events:none; }
+.affix .prefix + input { padding-left:36px; }
+.affix .suffix { position:absolute; right:12px; color:var(--btc); font-size:.78rem; font-weight:600; pointer-events:none; }
+.affix input[type=number] { padding-right:46px; }
+.chips { display:flex; gap:6px; flex-wrap:wrap; min-height:26px; align-items:center; }
+.chips button { background:#0f172a; color:var(--muted); border:1px solid var(--line); padding:4px 10px; font-size:.72rem; font-weight:500; border-radius:99px; }
+.chips button:hover { color:var(--accent); border-color:var(--accent); }
+.livetag { font-size:.72rem; color:#34d399; }
+.summary { background:#0f172a; border:1px solid var(--line); border-radius:12px; padding:12px 16px; display:grid; gap:8px; font-size:.85rem; }
+.summary.empty { text-align:center; padding:14px; }
+.summary.bad { border-color:#ef444466; background:#ef444412; color:#fca5a5; }
+.srow { display:flex; justify-content:space-between; gap:12px; color:var(--muted); }
+.srow b { color:#e2e8f0; font-weight:600; text-align:right; }
+.srow.total { border-top:1px dashed var(--line); border-bottom:1px dashed var(--line); padding:8px 0; font-size:.95rem; }
+.srow.total b.ok { color:#34d399; } .srow.total b.down { color:#f87171; }
+.submitbtn { padding:13px; font-size:.95rem; color:#fff; border-radius:12px; transition:filter .2s; }
+.submitbtn:hover:not(:disabled) { filter:brightness(1.1); }
+.sellbtn { background:#ef4444; } .buybtn { background:#10b981; }
+@media (max-width:720px) { .c4, .c6 { grid-column:span 12; } }
+
+.tgrid .field { display:grid; gap:6px; align-content:start; }
+.c8 { grid-column:span 8; }
+.cardhead { display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; }
+.cardhead h2 { margin:0; }
+.editpill { font-size:.72rem; padding:4px 10px; border-radius:99px; background:#f59e0b20; color:var(--accent); border:1px solid #f59e0b44; }
+.card.editing { border-color:#f59e0b66; box-shadow:0 0 0 3px #f59e0b14; }
+.formactions { display:flex; gap:8px; align-items:end; align-self:end; }
+.formactions button { flex:1; padding:11px 14px; border-radius:10px; }
+.formactions .primary { flex:2; }
+@media (max-width:720px) { .c8 { grid-column:span 12; } }
